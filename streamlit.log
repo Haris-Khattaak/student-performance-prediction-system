@@ -1,0 +1,30 @@
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-12-29 14:30:01.090 Uvicorn server started on 0.0.0.0:8502
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8502
+  Network URL: http://172.28.0.12:8502
+  External URL: http://136.85.168.187:8502
+
+2026-12-29 14:31:12.129 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:14.042 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:16.044 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:19.057 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:22.844 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:25.277 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:26.549 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:29.693 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:33.076 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:38.641 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:43.761 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:53.435 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:31:57.885 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:32:03.177 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:32:08.274 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:32:14.250 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:32:18.098 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:32:23.153 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
+2026-12-29 14:32:28.601 Rejecting WebSocket connection with disallowed Origin or Host header: origin=https://8502-m-s-usw4b3-3tfmgo1lyv7yp-b.us-west4.prod.r.colab.dev, host=m-s-usw4b3-3tfmgo1lyv7yp.us-west4-b.c.codatalab-user-runtimes.internal:8007
