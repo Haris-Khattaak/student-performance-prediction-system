@@ -21,7 +21,7 @@ st.write(
 )
 
 # Model folder
-MODEL_DIR = os.path.join(os.path.dirname(__file__), "models")
+MODEL_DIR = os.path.dirname(__file__)
 
 # Load trained models
 @st.cache_resource
